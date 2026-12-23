@@ -3,7 +3,7 @@ import os
 import json
 import numpy as np
 try:
-    import cv2
+import cv2
 except ImportError:
     cv2 = None
 from model import ChangeDetectionModel
